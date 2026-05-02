@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-kindle-bg: #FDFCFB;
+  --color-kindle-ink: #1A1A1A;
+  --color-kindle-gray-light: #F0F0F0;
+  --color-kindle-gray-dark: #333333;
+}
+
+@layer base {
+  body {
+    @apply bg-kindle-bg text-kindle-ink font-sans antialiased;
+    scroll-behavior: auto;
+  }
+
+  :focus-visible {
+    @apply outline-4 outline-kindle-ink outline-offset-2;
+  }
+}
+
+/* Kindle Browser Optimizations */
+@media screen and (max-color-index: 16) {
+  * {
+    box-shadow: none !important;
+    transition: none !important;
+  }
+}

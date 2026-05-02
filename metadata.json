@@ -1,0 +1,6 @@
+{
+  "name": "Kindle Task Explorer",
+  "description": "A high-contrast, e-ink optimized task manager for Kindle and web, featuring offline sync and AI-suggested glyphs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
